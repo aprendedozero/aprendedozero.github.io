@@ -1,7 +1,7 @@
 /* Aprende a Programar - service worker simples e seguro.
    Network-first: sempre busca a versao nova; o cache e so reserva offline.
    Nao toca no progresso salvo (localStorage), que fica fora daqui. */
-const CACHE = "aprende-v2026-12-17-nuvem-ativa";
+const CACHE = "aprende-v2026-12-17-checklist-404";
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE)
@@ -20,7 +20,7 @@ self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
+  if (url.origin !== self.location.origin) return; // CDN do Pyodide etc.: rede direta
   event.respondWith(
     fetch(req)
       .then((res) => {
