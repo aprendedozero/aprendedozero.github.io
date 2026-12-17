@@ -1,4 +1,7 @@
-const CACHE = "aprende-v2026-12-17-downloads-apk-windows";
+/* Aprende a Programar - service worker simples e seguro.
+   Network-first: sempre busca a versao nova; o cache e so reserva offline.
+   Nao toca no progresso salvo (localStorage), que fica fora daqui. */
+const CACHE = "aprende-v2026-12-17-nuvem-ativa";
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE)
