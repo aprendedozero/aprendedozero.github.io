@@ -1,0 +1,32 @@
+{
+  "name": "Aprende a Programar",
+  "short_name": "Aprende a Programar",
+  "description": "Programação do zero, Pacote Office com foco em Excel, digitação com prática real, inglês e português do básico ao avançado. Grátis, com aulas em áudio.",
+  "lang": "pt-BR",
+  "id": ".",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#14532d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

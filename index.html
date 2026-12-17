@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="color-scheme" content="light dark" />
+    <!-- Segurança: mesma CSP do _headers do site público (defesa em
+         profundidade, caso o cabeçalho se perca numa republicação).
+         'unsafe-eval' é necessário: o Pyodide (Python no navegador)
+         chama eval() na inicialização para registrar suas funções
+         EM_ASM/EM_JS — testado em 17/12/2026, sem ele a prática de
+         Python não carrega. frame-ancestors não vai aqui porque meta
+         CSP ignora essa diretiva; ela fica no _headers. -->
+    <!-- connect-src inclui *.supabase.co: login (e-mail/senha + Google) e
+         sincronização do progresso. img-src inclui a foto do perfil Google.
+         O restante do endurecimento continua igual. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://cdn.jsdelivr.net https://*.supabase.co wss://*.supabase.co; worker-src 'self' blob:; media-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <!-- Empty inline icon: stops the browser fetching /favicon.ico, which
+         lives outside the space's routes and fails auth. The public site
+         package swaps this for the real icon + manifest (PWA). -->
+    <link rel="icon" href="./icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#14532d" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <title>Aprende a Programar — Programação do zero, Pacote Office/Excel, Digitação, Inglês e Português</title>
+    <meta name="description" content="Aprenda grátis, do zero: programação Python em 90 dias, Pacote Office com foco em Excel, digitação com prática real, inglês e português do básico ao avançado. Aulas em áudio, exercícios e app para celular e Windows." />
+    <link rel="canonical" href="https://aprendedozero.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aprende a Programar" />
+    <meta property="og:title" content="Aprende a Programar — do zero, grátis" />
+    <meta property="og:description" content="Programação do zero, Pacote Office/Excel, digitação com prática real, inglês e português do básico ao avançado. Aulas em áudio e app para celular e Windows." />
+    <meta property="og:url" content="https://aprendedozero.github.io/" />
+    <meta property="og:image" content="https://aprendedozero.github.io/icon-512.png" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Aprende a Programar — do zero, grátis" />
+    <meta name="twitter:description" content="Programação do zero, Pacote Office/Excel, digitação, inglês e português. Grátis, com app para celular e Windows." />
+    <meta name="twitter:image" content="https://aprendedozero.github.io/icon-512.png" />
+    
+  <link rel="stylesheet" crossorigin href="./assets/index-zq8fjth7.css"><script type="module" crossorigin src="./assets/index-k7h8k4yv.js"></script></head>
+  <body>
+    <div
+      data-generated-space-root=""
+    ></div>
+  </body>
+</html>
