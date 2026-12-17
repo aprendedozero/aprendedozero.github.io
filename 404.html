@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'self'; form-action 'self'" />
+    <title>Página não encontrada (404) — Aprende do Zero</title>
+    <meta name="description" content="Esta página não existe ou mudou de lugar. Volte para a página inicial do Aprende do Zero e continue aprendendo grátis, do zero absoluto." />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <meta name="theme-color" content="#0B2456" />
+    <style>
+      :root {
+        --bg: #f4f7ff;
+        --surface: #ffffff;
+        --text: #10203f;
+        --dim: #53627d;
+        --border: #d9e2f3;
+        --navy: #0b2456;
+        --yellow: #ffc928;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #071633;
+          --surface: #0e2450;
+          --text: #f7f9ff;
+          --dim: #b9c6e2;
+          --border: #24406f;
+          --navy: #ffc928;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100svh;
+        display: flex;
+        flex-direction: column;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Avenir Next", system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 18px 20px;
+        max-width: 960px;
+        width: 100%;
+        margin: 0 auto;
+      }
+      header img { width: 44px; height: 44px; border-radius: 12px; }
+      header .brand { line-height: 1.15; }
+      header .brand strong {
+        display: block;
+        font-size: 17px;
+        font-weight: 900;
+        letter-spacing: -0.02em;
+      }
+      header .brand span { font-size: 12px; font-weight: 600; color: var(--dim); }
+      main {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px 20px 48px;
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 40px 28px;
+        max-width: 560px;
+        width: 100%;
+        text-align: center;
+      }
+      .code {
+        font-size: clamp(72px, 18vw, 120px);
+        font-weight: 900;
+        line-height: 1;
+        letter-spacing: -0.04em;
+        color: var(--navy);
+        margin: 0;
+      }
+      .code .zero { color: var(--yellow); }
+      @media (prefers-color-scheme: dark) {
+        .code .zero { color: #f7f9ff; }
+      }
+      h1 { font-size: 26px; font-weight: 900; letter-spacing: -0.02em; margin: 16px 0 10px; }
+      p { color: var(--dim); font-size: 16px; line-height: 1.55; margin: 0 auto 26px; max-width: 42ch; }
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+      a.btn {
+        display: inline-block;
+        padding: 14px 24px;
+        border-radius: 999px;
+        font-weight: 800;
+        font-size: 16px;
+        text-decoration: none;
+      }
+      a.primary { background: #0b2456; color: #ffffff; }
+      a.primary:hover, a.primary:focus-visible { background: #12306e; }
+      a.secondary { background: transparent; color: var(--text); border: 2px solid var(--border); }
+      a.secondary:hover, a.secondary:focus-visible { border-color: var(--yellow); }
+      footer {
+        text-align: center;
+        padding: 0 20px 28px;
+        color: var(--dim);
+        font-size: 13px;
+      }
+      footer a { color: inherit; font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="/icon-192.png" alt="" width="44" height="44" />
+      <div class="brand">
+        <strong>Aprende do Zero</strong>
+        <span>Aprende a Programar</span>
+      </div>
+    </header>
+    <main>
+      <div class="card">
+        <p class="code" aria-hidden="true">4<span class="zero">0</span>4</p>
+        <h1>Ops! Esta página não existe.</h1>
+        <p>
+          O endereço pode ter sido digitado errado ou a página mudou de lugar.
+          Não se preocupe: suas aulas continuam aqui, grátis e do zero absoluto.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="/">Voltar para a página inicial</a>
+          <a class="btn secondary" href="/#cursos">Ver os cursos</a>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <a href="https://aprendedozero.github.io/">aprendedozero.github.io</a>
+    </footer>
+  </body>
+</html>
